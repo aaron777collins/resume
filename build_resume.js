@@ -129,7 +129,7 @@ const doc = new Document({
 
       // -- Senior SDE --
       titleLine("Senior Software Development Engineer"),
-      companyDateLine("Criteo", "Ann Arbor, MI", "Apr 2026 - Present"),
+      companyDateLine("Criteo", "Toronto, ON", "Apr 2026 - Present"),
       bullet([
         { text: "Go-to leader for mission-critical ad systems", bold: true },
         " processing ",
@@ -174,7 +174,7 @@ const doc = new Document({
 
       // -- SDE II --
       titleLine("Software Development Engineer II"),
-      companyDateLine("Criteo", "Ann Arbor, MI", "Oct 2024 - Apr 2026"),
+      companyDateLine("Criteo", "Toronto, ON", "Oct 2024 - Apr 2026"),
       bullet([
         "Developed ",
         { text: "Claude Code Helper", bold: true },
@@ -205,7 +205,7 @@ const doc = new Document({
 
       // -- SDE --
       titleLine("Software Development Engineer"),
-      companyDateLine("Criteo", "Ann Arbor, MI", "Oct 2023 - Oct 2024"),
+      companyDateLine("Criteo", "Toronto, ON", "Oct 2023 - Oct 2024"),
       bullet([
         "Shipped auction-based bidding and multi-creative display ads, ",
         { text: "giving advertisers new ways to buy and scale campaigns", bold: true },
