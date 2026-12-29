@@ -267,7 +267,7 @@ const doc = new Document({
         "Personal AI dev system where Claude Code, opencode, and LobeHub agents share ",
         { text: "one Kanban board, Slack, and a private server", bold: true },
         " through MCP; they plan, code, and open PRs, with deploys and secrets gated behind ",
-        { text: "one-tap approval", bold: true },
+        { text: "one‑tap approval", bold: true },
         ".",
       ]),
 
