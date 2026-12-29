@@ -318,7 +318,6 @@ const doc = new Document({
 
       new Paragraph({
         spacing: { before: 80, after: 0 },
-        indent: { left: 270 },
         children: [
           new TextRun({ text: "More projects at ", italics: true, size: 20, font: FONT }),
           link("aaroncollins.info/projects", "https://www.aaroncollins.info/projects/"),
