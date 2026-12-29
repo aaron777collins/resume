@@ -323,7 +323,7 @@ const doc = new Document({
         { text: "Four self-hosted AI studios on one shared toolkit", bold: true },
         ": documents, ads and media, market research, and an all-in-one hub, each with an MCP server for AI agents, single sign-on, and a rights record on every asset. Runs via ",
         link("openmytoken.com", "https://openmytoken.com"),
-        ", an LLM cloud network I collaborate on (built the initial MVP).",
+        ", an LLM cloud network I collaborate on.",
       ]),
 
       new Paragraph({
