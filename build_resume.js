@@ -262,6 +262,13 @@ const doc = new Document({
       }),
       sectionHeading("Projects"),
 
+      projectTitleLine("Integrated AI Dev System", "2026 - Present"),
+      bullet([
+        "How I build: Claude Code, opencode, and LobeHub agents share ",
+        { text: "one Kanban board, Slack, and a private dev server", bold: true },
+        " through MCP; agents plan, code, and open PRs, while site changes and secrets wait for my one-tap approval.",
+      ]),
+
       projectTitleLine("AI Studios (Docs, Ads, Market Lab, All-in-One Hub)", "2026 - Present"),
       bullet([
         { text: "Three self-hosted AI studios on one shared toolkit", bold: true },
