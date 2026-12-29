@@ -318,12 +318,12 @@ const doc = new Document({
         link("Docs", "https://www.aaroncollins.info/MinecraftDatapackLanguage/"),
       ]),
 
-      projectTitleLine("Control Windows", "Jun 2020 - Jan 2023"),
+      projectTitleLine("AI Studios (Docs, Ads, Market Lab, All-in-One)", "2026 - Present"),
       bullet([
-        "Desktop automation tool (Python, PyAutoGUI) that auto-generates automation code. ",
-        link("GitHub", "https://github.com/aaron777collins/Control-Windows"),
-        " | ",
-        link("Docs", "https://www.aaroncollins.info/projects/Control-Windows.html"),
+        { text: "Four self-hosted AI studios on one shared toolkit", bold: true },
+        ": documents, ads and media, market research, and an all-in-one hub, each with an MCP server for AI agents, single sign-on, and a rights record on every asset. Runs on ",
+        link("openmytoken.com", "https://openmytoken.com"),
+        ", an LLM cloud network I collaborate on (built the initial MVP).",
       ]),
 
       new Paragraph({
