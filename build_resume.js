@@ -262,6 +262,14 @@ const doc = new Document({
       }),
       sectionHeading("Projects"),
 
+      projectTitleLine("AI Studios (Docs, Ads, Market Lab, All-in-One)", "2026 - Present"),
+      bullet([
+        { text: "Four self-hosted AI studios on one shared toolkit", bold: true },
+        ": documents, ads and media, market research, and an all-in-one hub, each with an MCP server for AI agents, single sign-on, and a rights record on every asset. Runs via ",
+        link("openmytoken.com", "https://openmytoken.com"),
+        ", an LLM cloud network I collaborate on.",
+      ]),
+
       projectTitleLine("Finledger", "2026 - Present"),
       bullet([
         "Building a finance app that detects recurring costs to ",
@@ -286,16 +294,6 @@ const doc = new Document({
         link("sophie-voice-bridge", "https://www.aaroncollins.info/projects/sophie-voice-bridge.html"),
       ]),
 
-      projectTitleLine("PortableRalph", "2026"),
-      bullet([
-        "Open-source autonomous AI coding loop for any repo on Linux, macOS, and Windows; ",
-        { text: "13+ GitHub stars", bold: true },
-        ". ",
-        link("GitHub", "https://github.com/aaron777collins/portableralph"),
-        " | ",
-        link("Docs", "https://www.portableralph.com/"),
-      ]),
-
       projectTitleLine("ZeroTier-GUI-Arch", "2024 - 2025"),
       bullet([
         "Ported and improved ZeroTier-GUI for Steam Deck and Arch Linux, ",
@@ -316,14 +314,6 @@ const doc = new Document({
         link("GitHub", "https://github.com/aaron777collins/MinecraftDatapackLanguage"),
         " | ",
         link("Docs", "https://www.aaroncollins.info/MinecraftDatapackLanguage/"),
-      ]),
-
-      projectTitleLine("AI Studios (Docs, Ads, Market Lab, All-in-One)", "2026 - Present"),
-      bullet([
-        { text: "Four self-hosted AI studios on one shared toolkit", bold: true },
-        ": documents, ads and media, market research, and an all-in-one hub, each with an MCP server for AI agents, single sign-on, and a rights record on every asset. Runs via ",
-        link("openmytoken.com", "https://openmytoken.com"),
-        ", an LLM cloud network I collaborate on.",
       ]),
 
       new Paragraph({
