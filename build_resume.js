@@ -264,17 +264,16 @@ const doc = new Document({
 
       projectTitleLine("Integrated AI Dev System", "2026 - Present"),
       bullet([
-        "Personal AI dev system where Claude Code, OpenCode, and LobeHub agents share ",
-        { text: "one Kanban board and a private server", bold: true },
-        " through MCP and report via Slack; they plan, code, and open PRs, with deploys and secrets gated behind ",
-        { text: "one‑tap approval", bold: true },
-        ".",
+        "Self-hosted AI dev system that ",
+        { text: "connects Claude Code, OpenCode, and LobeHub agents", bold: true },
+        " to one Kanban board: plans, codes, opens PRs, and reports via Slack, with deploys and secrets gated behind one\u2011tap approval (MCP, Authelia SSO).",
       ]),
 
       projectTitleLine("AI Studios (Docs, Ads, Market Lab, All-in-One Hub)", "2026 - Present"),
       bullet([
-        { text: "Three self-hosted AI studios on one shared toolkit", bold: true },
-        " (documents, ads and media, market research), plus a hub where AI chains them together; each has an MCP server for AI agents, single sign-on, and a rights record on every asset. Runs via ",
+        "Three self-hosted AI studios (documents, ads and media, market research) and a hub that ",
+        { text: "chains them together with AI", bold: true },
+        ", built on one shared toolkit with MCP servers, single sign-on, and a rights record on every asset; runs via ",
         link("openmytoken.com", "https://openmytoken.com"),
         ", an LLM cloud network I collaborate on.",
       ]),
