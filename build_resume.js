@@ -266,14 +266,14 @@ const doc = new Document({
       bullet([
         "Self-hosted AI dev system that ",
         { text: "connects Claude Code, OpenCode, and LobeHub agents", bold: true },
-        " to one Kanban board: plans, codes, opens PRs, and reports via Slack, with one\u2011tap approval for deploys (MCP).",
+        " to one Kanban board: plans, codes, opens PRs, and reports via Slack, with one\u2011tap approval for deploys.",
       ]),
 
       projectTitleLine("AI Studios (Docs, Ads, Market Lab, All-in-One Hub)", "2026 - Present"),
       bullet([
         "Three self-hosted AI studios (docs, ads, market research) and a hub that ",
         { text: "chains them together with AI", bold: true },
-        ", on one shared toolkit (MCP, SSO); runs via ",
+        ", on one shared toolkit with MCP; runs via ",
         link("openmytoken.com", "https://openmytoken.com"),
         ", an LLM cloud network I collaborate on.",
       ]),
