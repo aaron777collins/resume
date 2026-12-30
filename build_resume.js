@@ -254,7 +254,7 @@ const doc = new Document({
       bullet([
         "Promoted from TA to ",
         { text: "Head TA", bold: true },
-        " for the Python programming course: ran the course with the professor and handled academic integrity cases."
+        " for the Python programming course: managed the course with the professor and handled academic integrity cases."
       ]),
 
       // ═══ PROJECTS (page 2) ═══
