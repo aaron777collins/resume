@@ -252,8 +252,9 @@ const doc = new Document({
         link("ConnectedDrivingPipelineV4", "https://www.aaroncollins.info/ConnectedDrivingPipelineV4/"),
       ]),
       bullet([
+        "Promoted from TA to ",
         { text: "Head TA", bold: true },
-        " for the Python programming course, plus TA for one other course."
+        " for the Python programming course: ran the course with the professor and handled academic integrity cases."
       ]),
 
       // ═══ PROJECTS (page 2) ═══
