@@ -239,7 +239,7 @@ const doc = new Document({
       bullet([
         "Led connected-vehicle ",
         { text: "ML research", bold: true },
-        ", managing and mentoring a team of research assistants."
+        ", onboarding and mentoring a second research assistant."
       ]),
       bullet([
         "Published a cognitive load recognition paper (scikit-learn, eye-tracking) at ",
